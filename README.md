@@ -1,0 +1,2 @@
+# practicals
+devops git practicals
